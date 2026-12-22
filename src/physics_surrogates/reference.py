@@ -15,7 +15,7 @@ import math
 import numpy as np
 
 # numpy >= 2.0 renamed trapz -> trapezoid.
-_trapz = getattr(np, "trapezoid", np.trapz)
+_trapz = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
 
 
 def burgers_initial_condition(x: np.ndarray | float) -> np.ndarray | float:

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Import error on recent NumPy releases, which no longer ship `np.trapz`: the old name is now
+  looked up only when `np.trapezoid` is missing. All 84 tests pass on NumPy 2.5.5.
+
 ## 0.3.0 — 2026-11-24
 
 ### Added
